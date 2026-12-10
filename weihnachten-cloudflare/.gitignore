@@ -1,0 +1,4 @@
+node_modules/
+.wrangler/
+# Kopie von site/index.html aus dem Zip, nur für den Upload
+public/
